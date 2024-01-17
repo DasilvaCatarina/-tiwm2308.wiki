@@ -4,7 +4,8 @@ Contudo, durante a realização deste esboço houve algumas alterações que ser
 Os esboços seguintes são algumas das idades fundadas e discutidas durante as aulas sendo este o resultado:
 
 Pagina sobre o pinhão
-![Captura de ecrã 2024-01-17 171437](https://github.com/DasilvaCatarina/-tiwm2308/assets/114519451/20fbf790-d20a-427c-9770-09241d1ecb60)
+![Captura de ecrã 2024-01-17 171437](https://github.com/DasilvaCatarina/-tiwm2308/assets/114519451/20fbf790-d20a-427c-9770-09241d1ecb60)               
+
 Pagina sobre Régua
 
 ![Captura de ecrã 2024-01-17 171459](https://github.com/DasilvaCatarina/-tiwm2308/assets/114519451/af6dd619-d3e6-475b-834c-f22a24cab469)
